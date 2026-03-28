@@ -1,4 +1,4 @@
-# ⚡ Ultra-Low Latency C++ Limit Order Book Engine
+# Ultra-Low Latency C++ Limit Order Book Engine
 
 > **C++20 · Lock-Free · Cache-Aligned · Price-Time Priority · Nanosecond Latency**  
 > A production-grade matching engine built to the standards of Jane Street, Citadel Securities, and Virtu.
